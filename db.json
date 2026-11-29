@@ -1,0 +1,41 @@
+{
+  "bikes": [
+    {
+      "name": " GT 650",
+      "brand": "ROYAL ENFIELD",
+      "category": "BIKE",
+      "year": "2026",
+      "engineCC": "650",
+      "price": "5000",
+      "image": "https://images.timesnownews.com/photo/msid-153872598/153872598.jpg?thumbsize=92900",
+      "description": "bike",
+      "available": true,
+      "id": "2UGIXtLJi6s"
+    },
+    {
+      "name": "RX 100",
+      "brand": "YAMAHA",
+      "category": "BIKE",
+      "year": "2000",
+      "engineCC": "100",
+      "price": "5000",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWiiTV1zmYM8HXho4gbwqqoJs3KF1twMFwD6CK41-d_YSCn45p9jShNRY&s=10",
+      "description": "A Vintage Ride",
+      "available": true,
+      "id": "vr3L-g7VTGc"
+    }
+  ],
+  "bookings": [
+    {
+      "customerName": "Vipin.p.p",
+      "email": "vipinpp597@gmail.com",
+      "phone": "9989889898898",
+      "startDate": "2026-11-28",
+      "endDate": "2026-12-12",
+      "bikeId": "vr3L-g7VTGc",
+      "bikeName": "RX 100",
+      "price": "5000",
+      "id": 1
+    }
+  ]
+}
